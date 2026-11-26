@@ -1,0 +1,6 @@
+video-07-davi-e-o-gigante/videos/log-*.txt
+video-07-davi-e-o-gigante/videos/*.wav
+video-07-davi-e-o-gigante/videos/*.json
+video-07-davi-e-o-gigante/videos/still-*
+video-07-davi-e-o-gigante/videos/*.mp4.part
+__pycache__/

@@ -1,6 +1,6 @@
 # Assim Que Funciona — Área de transferência (Win+V)
 
-Canal: Doug Tudo Dicas (Tecnologia) · Short vertical 9:16 · Editor: Remotion, no estilo das animações do Fotos e do Waze.
+Canal: Doug Tudo Dicas (Tecnologia) · Short vertical 9:16 · Editor: Remotion, no estilo das animações do Fotos e do Waze. · Publicação: terça, 15/12, no slot do ATALHO.
 
 **Regra do formato:** explicar o mecanismo por dentro, não só listar o atalho. Se virar "aperta Win+V", perde a graça do Assim Que Funciona.
 
